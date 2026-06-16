@@ -1,0 +1,6 @@
+{
+  "name": "Bangalore Salon Discovery & AI Advisor",
+  "description": "Locate top premier beauty salons across Bangalore, book instant appointments, and enjoy smart hairstyles styling recommendations matching individual skin layouts via GlowAI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
